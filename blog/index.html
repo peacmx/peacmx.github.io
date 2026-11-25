@@ -4,7 +4,7 @@ title: Blog
 ---
 <div class="container" style="padding-top: 50px; padding-bottom: 70px;">
   <div class="row blog-grid">
-    {% assign visibles = site.posts | where_exp: "p", "p.modal-id == nil" %}
+    {% assign visibles = site.posts | where_exp: "p", "p.modal-id == nil" | where_exp: "p", "p.oculto != true" %}
     {% for post in visibles %}
     {% assign a = site.data.authors[post.author] %}
     {% assign palabras = post.content | strip_html | number_of_words %}
