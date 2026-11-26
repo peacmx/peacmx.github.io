@@ -138,6 +138,47 @@ header.blog-header .post-keywords {
     font-size: 14px;
     color: #777;
 }
+.entrada h2,
+.entrada h3,
+.entrada h4,
+.entrada h5 {
+    text-transform: none;
+    letter-spacing: normal;
+    line-height: 1.3;
+    margin: 35px 0 15px;
+}
+.entrada h2 { font-size: 24px; }
+.entrada h3 { font-size: 21px; }
+.entrada h4 { font-size: 18px; }
+.entrada #compartir h4,
+.entrada #citar h4 {
+    font-size: 17px;
+    margin-top: 0;
+}
+@media (min-width: 768px) {
+    .entrada h2 { font-size: 27px; }
+    .entrada h3 { font-size: 23px; }
+    .entrada h4 { font-size: 20px; }
+}
+.fin-entrada {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    max-width: 320px;
+    margin: 50px auto 30px;
+    color: #999;
+}
+.fin-entrada::before,
+.fin-entrada::after {
+    content: "";
+    flex: 1;
+    border-top: 1px solid #ccc;
+}
+.fin-entrada span {
+    font-size: 28px;
+    line-height: 1;
+}
 </style>
  {% if page.collection == 'posts' %}
 <meta property="og:type" content="article">

@@ -14,6 +14,9 @@ layout: blog
 <article class="container entrada" style="max-width: 800px; padding-top: 40px; padding-bottom: 60px;">
 
   {{ content }}
+
+ <div class="fin-entrada" aria-hidden="true"><span>❦</span></div>
+
 {% assign c_url = url_completa | url_encode %}
   {% assign c_titulo = page.title | url_encode %}
   <section id="compartir" style="margin-top: 40px;">

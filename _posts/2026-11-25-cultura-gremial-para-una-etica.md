@@ -8,9 +8,6 @@ image: /img/blog/senal.jpg
 ---
 
 
-> Intervención de Carolina Daza presentada en el XX DICE el 25 de octubre de 2026.
-
-
 ## El sueño editorial contra el muro de los contactos
 
 Como muchos jóvenes, al egresar de letras, una de mis primeras metas era
@@ -99,7 +96,7 @@ voz para rechazar pruebas que están concebidas para hacernos fallar y
 miden nuestro intelecto con parámetros inhumanos. Una profesión que
 tolera pruebas poco éticas termina tolerando condiciones indignas.
 
-# De la soledad al consenso
+## De la soledad al consenso
 
 Toda esta reflexión no hubiera sido posible sin un grupo de personas
 dispuestas a escucharme, que, por cierto, encontré mientras cursaba el
@@ -135,3 +132,5 @@ dispuestos a aceptar en grupo.
 Quizá así dejemos de ser el oficio invisible del que tanto se habla y
 demos un paso hacia la profesionalización. Porque cuando callamos nos
 borramos, pero cuando nos escuchamos nos reconocemos.
+
+> Intervención de Carolina Daza presentada en el XX DICE el 25 de octubre de 2026.
