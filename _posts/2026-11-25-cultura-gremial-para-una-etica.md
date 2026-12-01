@@ -3,7 +3,7 @@ title: "Cultura gremial para la construcción de una ética profesional: el valo
 author: "Carolina Daza"
 categories: [DICE, Ponencia]
 keywords: [Cultura gremial, Ética profesional, Pruebas técnicas, Precarización laboral, corrección de estilo, Industria editorial, Contactos]
-oculto: true
+oculto: false
 image: /img/blog/senal.jpg
 ---
 
